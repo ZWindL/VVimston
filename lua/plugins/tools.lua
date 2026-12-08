@@ -180,4 +180,6 @@ return {
 			preset = "codicons",
 		},
 	},
+
+	{ "nvzone/showkeys", cmd = "ShowkeysToggle" },
 }
